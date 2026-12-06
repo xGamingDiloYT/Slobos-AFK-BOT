@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "dilmina3.aternos.me",
-    "port": 61139,
-    "version": "1.20.1"
+    "ip": "dilmina1.aternos.me",
+    "port": 54367,
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
